@@ -6,9 +6,9 @@ The project is developed as part of an Agile practical assignment to understand 
 -Student B
 -Student C
 ##Tools used
--GitHUb
+-GitHub
 -Agile board
 -Markdown
-##Branching stratergy
+##Branching strategy
 -main :stable code
 -feature branches:individual feature
